@@ -1,7 +1,6 @@
 document.addEventListener('DOMContentLoaded', function() {
     const navbar = document.getElementById('navbar');
     const navToggle = document.getElementById('nav-toggle');
-    const navLinks = document.querySelector('.nav-links');
     const links = document.querySelectorAll('.nav-link');
 
     // Navbar scroll effect
@@ -28,14 +27,17 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // Mobile toggle
+    // Sidebar toggle - expand/collapse
     navToggle.addEventListener('click', function() {
-        navLinks.classList.toggle('active');
+        navbar.classList.toggle('expanded');
+        document.body.classList.toggle('expanded-nav');
     });
 
+    // Close sidebar on link click (optional - keeps it collapsed after navigation)
     links.forEach(function(link) {
         link.addEventListener('click', function() {
-            navLinks.classList.remove('active');
+            navbar.classList.remove('expanded');
+            document.body.classList.remove('expanded-nav');
         });
     });
 
