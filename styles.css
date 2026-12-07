@@ -25,12 +25,7 @@ body.expanded-nav .container { margin-left: 260px; }
 .section { padding: 80px 0; }
 .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
 .fade-in.visible { opacity: 1; transform: translateY(0); }
-.section-title {
-    font-size: 2.5rem; font-weight: 700; text-align: center; margin-bottom: 10px;
-    background: linear-gradient(90deg, #fff, #8b5cf6, #22d3ee);
-    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    background-clip: text; letter-spacing: -1px;
-}
+
 .section-subtitle { text-align: center; color: var(--text-muted); font-size: 1.1rem; margin-bottom: 50px; }
 .highlight { color: var(--accent); }
 /* Left Sidebar Navbar */
@@ -302,17 +297,17 @@ body.expanded-nav .container { margin-left: 260px; }
 }
 .skill-tag:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
 /* Projects */
-.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; align-items: stretch; }
 .project-card {
     background: var(--card); border: 1px solid var(--glass-border); border-radius: 16px;
-    overflow: hidden; transition: transform 0.3s, border-color 0.3s; display: flex; flex-direction: column;
+    overflow: hidden; transition: transform 0.3s, border-color 0.3s; display: flex; flex-direction: column; height: 100%;
 }
 .project-card:hover { transform: translateY(-6px); border-color: var(--primary); }
 .project-thumbnail {
     height: 160px; background: linear-gradient(135deg, var(--primary), var(--primary-hover));
     color: #fff; display: flex; align-items: center; justify-content: center; font-size: 2.5rem;
 }
-.project-content { padding: 24px; flex: 1; display: flex; flex-direction: column; }
+.project-content { padding: 24px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
 .project-category {
     font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;
     color: var(--accent); margin-bottom: 10px;
