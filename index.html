@@ -1,106 +1,273 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bhanu Kiran Kumar Reddy | Portfolio</title>
+    <title>Bhanu Kiran Kumar Reddy | Software Engineer</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Portfolio of Bhanu Kiran Kumar Reddy - Software Engineer at Infosys, Full-Stack Developer, Cloud Native, Distributed Systems, AI & RAG">
 </head>
 <body>
-    <header>
-        <h1>Bhanu Kiran Kumar Reddy</h1>
-        <p>Software Developer | AI & ML Enthusiast</p>
-    </header>
-    
-    <nav>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">BKR<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#resume" class="nav-link">Resume</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#blogs" class="nav-link">Blogs</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
+        <div class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
     </nav>
-    
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Hello! I'm Bhanu, a passionate software developer specializing in AI, Machine Learning, and Deep Learning. I enjoy solving problems with code.</p>
-    </section>
-    
-    <section id="education">
-        <h2>Education</h2>
-        <p><strong>Bachelor of Technology (CSE)</strong> - VIT Amaravati (CGPA: 8.88)</p>
-        <p><strong>Intermediate (MPC)</strong> - Narayana Junior College, Hyderabad (98%)</p>
-        <p><strong>Matriculation (SSC)</strong> - Indus High School, Kurnool (96.7%)</p>
-    </section>
-    
-    <section id="experience">
-        <h2>Experience</h2>
-        <div class="experience">
-            <h3>SmartInternz - AI Industrial Certification (Google TensorFlow)</h3>
-            <p>● Developed a water level prediction model using CNN.</p>
-            <p>● Integrated Machine Learning with Flask for web-based predictions.</p>
-            <p>● Built a full-stack web interface using HTML, CSS, and Flask.</p>
-            <p><strong>Technologies:</strong> Flask, Python, HTML, CSS</p>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-wrapper">
+            <div class="hero-content">
+                <div class="hero-badge">Software Engineer &#8226; Infosys</div>
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Bhanu Kiran</span></h1>
+                <h2 class="hero-subtitle">Full-Stack Developer &#8226; Cloud Native &#8226; Distributed Systems</h2>
+                <p class="hero-description">I build scalable microservices, design distributed systems, and craft AI-powered applications with RAG agents and context engineering. GATE 2025 &amp; 2026 qualified.</p>
+                <div class="hero-actions">
+                    <a href="#resume" class="btn btn-primary">View Resume</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    <a href="https://github.com/bhanukiran414" class="btn btn-ghost" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-number">2+</span><span class="stat-label">Years Experience</span></div>
+                    <div class="stat"><span class="stat-number">2</span><span class="stat-label">GATE Qualified</span></div>
+                    <div class="stat"><span class="stat-number">1</span><span class="stat-label">CCAF Certified</span></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="ascii-card glass-card">
+                    <div class="ascii-header">
+                        <span class="ascii-dot"></span>
+                        <span class="ascii-dot"></span>
+                        <span class="ascii-dot"></span>
+                        <span class="ascii-title">PORTRAIT (ASCII)</span>
+                    </div>
+                    <pre class="ascii-text" id="ascii-art">[ ASCII ART WILL BE ADDED IN NEXT STEP ]</pre>
+                </div>
+            </div>
         </div>
-    </section>
-    
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="project">
-            <h3>Home Automation System using Arduino Uno & Telegram Cloud</h3>
-            <p>Designed a smart home automation system using Arduino Uno and Telegram Cloud. Features include forced entry detection with a camera capturing intruders, remote appliance control via phone, smoke/fire detection, and real-time humidity level display.</p>
-            <p><strong>Technologies:</strong> Arduino Uno, Telegram API, IoT, Python, OpenCV, Sensors</p>
-        </div>
-        <div class="project">
-            <h3>Pneumonia Detection using CT Scan Images</h3>
-            <p>Built a deep learning model using neural networks to detect pneumonia from CT scan images.</p>
-            <p><strong>Technologies:</strong> Python, TensorFlow, Neural Networks</p>
-        </div>
-        <div class="project">
-            <h3>Digit Classifier</h3>
-            <p>Developed a sequential neural network that predicts digits (0-9) from images. Utilized VGG-16, Xception, and image processing techniques for accuracy improvement.</p>
-            <p><strong>Technologies:</strong> Python, Keras, TensorFlow, Flask</p>
-        </div>
-    </section>
-    
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>Python, Java </li>
-            <li>Oracle SQL </li>
-            <li>Power BI</li>
-            <li>Data Structures & Algorithms</li>
-            <li>Machine Learning, Deep Learning</li>
-            <li>Neural Networks, Gen AI</li>
-            <li>Linux, Flask</li>
-            <li>Database Management, Object Oriented Programming</li>
-        </ul>
-    </section>
-    
-    <section id="achievements">
-        <h2>Achievements</h2>
-        <p>● 4-star rating in Python, Java, SQL on HackerRank</p>
-        <p>● Earned all GenAI badges in Google Cloud Skills Boost</p>
-        <p>● Solved 100+ problems on LeetCode</p>
-    </section>
-    
-    <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: bhanukirankumarreddy777@gmail.com</p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/bhanu-kiran-kumar-reddy-498b9b276/">LinkedIn</a></p>
-    <p>GitHub: <a href="https://github.com/bhanukiran414">GitHub</a></p>
-    <p>LeetCode: <a href="https://leetcode.com/u/Bhanukiran7/">LeetCode</a></p>
-    <button onclick="window.location.href='mailto:bhanukirankumarreddy777@gmail.com'">Mail Me</button>
-    <button onclick="window.location.href='https://wa.me/916305896861'">WhatsApp Me</button>
     </section>
 
-    
+    <!-- Resume -->
+    <section id="resume" class="resume section">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            <div class="resume-grid">
+                <div class="resume-column">
+                    <h3 class="resume-sub"><i class="fas fa-briefcase"></i> Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Software Engineer</h4>
+                                <span class="timeline-company">Infosys</span>
+                                <span class="timeline-period">Present &#8226; India</span>
+                                <p>Designing and developing scalable microservices and distributed systems using Spring Boot, React, TypeScript, and cloud-native technologies.</p>
+                                <div class="chip-list">
+                                    <span class="chip">Spring Boot</span>
+                                    <span class="chip">Microservices</span>
+                                    <span class="chip">React</span>
+                                    <span class="chip">TypeScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="resume-sub"><i class="fas fa-graduation-cap"></i> Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Bachelor of Technology (CSE)</h4>
+                                <span class="timeline-company">VIT Amaravati</span>
+                                <span class="timeline-period">CGPA: 8.88</span>
+                                <p>Major in Computer Science &amp; Engineering with focus on AI, ML, and Distributed Systems.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Intermediate (MPC)</h4>
+                                <span class="timeline-company">Narayana Junior College, Hyderabad</span>
+                                <span class="timeline-period">98%</span>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Matriculation (SSC)</h4>
+                                <span class="timeline-company">Indus High School, Kurnool</span>
+                                <span class="timeline-period">96.7%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-column">
+                    <h3 class="resume-sub"><i class="fas fa-certificate"></i> Certifications &amp; Achievements</h3>
+                    <div class="achievements-list">
+                        <div class="achievement-card">
+                            <div class="ach-badge">CCAF</div>
+                            <h4>Harness Engineering Certified</h4>
+                            <p>Continuous Delivery &amp; Feature Management professional certification.</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="ach-badge">GATE</div>
+                            <h4>GATE 2025 &amp; 2026 Qualified</h4>
+                            <p>Qualified in Computer Science and Information Technology.</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="ach-badge">GCSB</div>
+                            <h4>Google Cloud Skills Boost</h4>
+                            <p>Earned all GenAI badges.</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="ach-badge">HR</div>
+                            <h4>HackerRank 4-Star</h4>
+                            <p>Python, Java, and SQL.</p>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="ach-badge">LC</div>
+                            <h4>LeetCode</h4>
+                            <p>100+ problems solved.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <p class="section-subtitle">Technologies I work with and love to build with.</p>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="cat-icon"><i class="fab fa-react"></i></div>
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="cat-icon"><i class="fas fa-code"></i></div>
+                    <h3>Backend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Flask</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="cat-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Distributed Systems</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Microservices</span>
+                        <span class="skill-tag">Load Balancing</span>
+                        <span class="skill-tag">Consul Servers</span>
+                        <span class="skill-tag">Distributed Systems</span>
+                        <span class="skill-tag">Service Discovery</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="cat-icon"><i class="fas fa-database"></i></div>
+                    <h3>Databases</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Oracle SQL</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Redis</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="cat-icon"><i class="fas fa-brain"></i></div>
+                    <h3>AI &amp; RAG</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">RAG Agents</span>
+                        <span class="skill-tag">Context Engineering</span>
+                        <span class="skill-tag">Gen AI</span>
+                        <span class="skill-tag">LLMs</span>
+                        <span class="skill-tag">Machine Learning</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="cat-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Certifications</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">CCAF (Harness)</span>
+                        <span class="skill-tag">GATE 2025</span>
+                        <span class="skill-tag">GATE 2026</span>
+                        <span class="skill-tag">Infosys</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blogs -->
+    <section id="blogs" class="blogs section">
+        <div class="container">
+            <h2 class="section-title">Blogs</h2>
+            <p class="section-subtitle">Technical deep dives coming next step &#8212; system design, AI agents, and cloud-native architecture.</p>
+            <div class="blogs-grid" id="blogs-container">
+                <div class="blog-card placeholder">
+                    <div class="blog-thumbnail">&#128221;</div>
+                    <div class="blog-content">
+                        <span class="blog-category">Coming Soon</span>
+                        <h3 class="blog-title">Blog topics will be added in the next step</h3>
+                        <p class="blog-excerpt">Stay tuned for articles on distributed systems, RAG, microservices, and Harness engineering.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> bhanukirankumarreddy777@gmail.com</p>
+                    <p><i class="fab fa-linkedin"></i> linkedin.com/in/bhanu-kiran-kumar-reddy-498b9b276</p>
+                    <p><i class="fab fa-github"></i> github.com/bhanukiran414</p>
+                    <p><i class="fas fa-leetcode"></i> leetcode.com/u/Bhanukiran7</p>
+                    <p><i class="fab fa-whatsapp"></i> +91 6305896861</p>
+                </div>
+                <div class="contact-actions">
+                    <a href="mailto:bhanukirankumarreddy777@gmail.com" class="btn btn-primary">Mail Me</a>
+                    <a href="https://wa.me/916305896861" class="btn btn-outline" target="_blank">WhatsApp Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <footer>
-        <p>&copy; 2025 Bhanu Kiran Kumar Reddy. All Rights Reserved.</p>
+        <div class="container">
+            <p>&copy; 2026 Bhanu Kiran Kumar Reddy. Built with &#10084;&#65039; and deployed on Cloudflare Pages.</p>
+        </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
