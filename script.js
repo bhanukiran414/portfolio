@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }, { threshold: 0.1 });
 
-    document.querySelectorAll('.skill-category, .timeline-item, .achievement-card, .blog-card, .resume-column h3').forEach(function(el) {
+    document.querySelectorAll('.skill-category, .timeline-item, .achievement-card, .project-card, .resume-column h3').forEach(function(el) {
         el.classList.add('fade-in');
         observer.observe(el);
     });
