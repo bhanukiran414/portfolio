@@ -1,369 +1,185 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bhanu Kiran Kumar Reddy | Software Engineer</title>
+    <meta name="theme-color" content="#090a12">
+    <meta name="description" content="Portfolio of Bhanu Kiran Kumar Reddy - Software Engineer, Full-Stack Developer, Distributed Systems and AI/RAG specialist.">
+    <title>Bhanu Kiran | Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <meta name="description" content="Portfolio of Bhanu Kiran Kumar Reddy - Software Engineer at Infosys, Full-Stack Developer, Cloud Native, Distributed Systems, AI & RAG">
 </head>
 <body>
-    <!-- Left Sidebar Navbar -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-logo" id="nav-logo" title="BKR Portfolio">
-            <span class="logo-full">BKR</span><span class="logo-dot">.</span>
-        </div>
-        <ul class="nav-links">
-            <li><a href="#home" class="nav-link active" data-label="Home"><i class="fas fa-house"></i><span class="link-text">Home</span></a></li>
-            <li><a href="#resume" class="nav-link" data-label="Resume"><i class="fas fa-file-alt"></i><span class="link-text">Resume</span></a></li>
-            <li><a href="#skills" class="nav-link" data-label="Skills"><i class="fas fa-layer-group"></i><span class="link-text">Skills</span></a></li>
-            <li><a href="#projects" class="nav-link" data-label="Projects"><i class="fas fa-code"></i><span class="link-text">Projects</span></a></li>
-            <li><a href="#contact" class="nav-link" data-label="Contact"><i class="fas fa-envelope"></i><span class="link-text">Contact</span></a></li>
-        </ul>
-        <div class="nav-footer">
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" title="Expand/Collapse">
-                <i class="fas fa-chevron-right"></i>
-            </button>
-        </div>
-    </nav>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
 
-    <!-- Hero -->
-    <section id="home" class="hero">
-        <div class="hero-bg"></div>
-        <div class="container hero-wrapper">
-            <div class="hero-content">
-                <div class="hero-badge">Software Engineer &#8226; Infosys</div>
-                <h1 class="hero-title">Hi, I'm <span class="highlight">Bhanu Kiran Kumar Reddy</span></h1>
-                <h2 class="hero-subtitle">Full-Stack Developer &#8226; Cloud Native &#8226; Distributed Systems</h2>
-                <p class="hero-description">I build scalable microservices, design distributed systems, and craft AI-powered applications with RAG agents and context engineering. GATE 2025 &amp; 2026 qualified.</p>
-                <div class="capabilities">
-                    <h3>What I Can Do</h3>
-                    <div class="cap-grid">
-                        <div class="cap-item"><i class="fas fa-code"></i> Full-Stack Development</div>
-                        <div class="cap-item"><i class="fas fa-brain"></i> RAG &amp; AI Agents</div>
-                        <div class="cap-item"><i class="fas fa-layer-group"></i> Agent Orchestration</div>
-                        <div class="cap-item"><i class="fas fa-rocket"></i> Harness CD / Feature Mgmt</div>
-                        <div class="cap-item"><i class="fas fa-network-wired"></i> Microservices &amp; Load Balancing</div>
-                        <div class="cap-item"><i class="fas fa-database"></i> Distributed Systems &amp; DBs</div>
+    <header class="topbar">
+        <a class="brand" href="#home" aria-label="Go to home">
+            <span class="brand-mark">BK</span>
+            <span class="brand-status"><i></i> available</span>
+        </a>
+        <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+            <a class="nav-link active" href="#home" data-section="home">01. Home</a>
+            <a class="nav-link" href="#resume" data-section="resume">02. Resume</a>
+            <a class="nav-link" href="#skills" data-section="skills">03. Stack</a>
+            <a class="nav-link" href="#projects" data-section="projects">04. Work</a>
+            <a class="nav-link" href="#contact" data-section="contact">05. Contact</a>
+        </nav>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+        <section id="home" class="hero section">
+            <div class="hero-grid">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow"><span>SOFTWARE ENGINEER</span> / INFOSYS</p>
+                    <h1>Building systems<br>that <em>think.</em></h1>
+                    <p class="hero-lede">I am <strong>Bhanu Kiran Kumar Reddy</strong>. I design distributed systems and full-stack products, from microservice architecture to RAG-powered AI agents.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+                        <a class="button button-secondary" href="#contact">Let's connect</a>
+                    </div>
+                    <div class="proof-row">
+                        <div><strong>500+</strong><span>Problems solved</span></div>
+                        <div><strong>GATE</strong><span>2025 + 2026</span></div>
+                        <div><strong>8.88</strong><span>VIT CGPA</span></div>
                     </div>
                 </div>
-                <div class="hero-actions">
-                    <a href="#resume" class="btn btn-primary">View Resume</a>
-                    <a href="#contact" class="btn btn-outline">Contact Me</a>
-                    <a href="https://github.com/bhanukiran414" class="btn btn-ghost" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat"><span class="stat-number">0-1</span><span class="stat-label">Years Experience</span></div>
-                    <div class="stat"><span class="stat-number">2</span><span class="stat-label">GATE Qualified</span></div>
-                    <div class="stat"><span class="stat-number">3</span><span class="stat-label">Certifications</span></div>
+
+                <div class="hero-orb reveal" aria-label="Animated system visualization">
+                    <div class="orb-ring ring-one"></div>
+                    <div class="orb-ring ring-two"></div>
+                    <div class="orb-core">
+                        <div class="core-label">SYSTEM</div>
+                        <div class="core-name">BHANU<br>KIRAN</div>
+                        <div class="core-code">&lt;/&gt;</div>
+                    </div>
+                    <span class="orbit-tag tag-one">SPRING</span>
+                    <span class="orbit-tag tag-two">REACT</span>
+                    <span class="orbit-tag tag-three">RAG</span>
+                    <span class="orbit-tag tag-four">CLOUD</span>
                 </div>
             </div>
-            <div class="hero-visual">
-                <div class="ascii-card glass-card">
-                    <pre class="ascii-text" id="ascii-art">                                      ::
-                                .     -==::--::  .
-                              --=++===++++=+++==---:.
-                            .===+*********#********++-.
-                           :==+**#*#############*****+=-.
-                          :++***################**+++**++===.
-                          -+**############***++===-:--=+*+++-
-                         .=**##*+++++*++++===--:::...:::-+*+-
-                          +**#+===---=======---:::...::::-++=:
-                          +**+---==========---::::::::::-:-++=
-                          =*+=--====------------::...:::---=++
-                          -*+=------:----------::......::--=+=
-                          -*+=-----======------=======---:--+:
-                           +=--=+***####**+++++**##*+====-::+
-                           -=:=++*****###**=--+*****+====-::-
-                           :--=+***##*****+-::==***##++=--::-:.
-                         .++-:--==+++++++==::.----==--::..::-+-
-                          =+::::::----====-::.:-:::.......:::=
-                          :+:---------=+=--::.::-=-:...:::::--
-                          .*-=========+===+==-==--=---------=:
-                          .*+++==+++===-+####**+:.:-------==+.
-                           +#*+++++++++**###****+++---=====+-
-                           .*#***+++*#%%##**+++*###*+====+*=
-                            -####***##**######**+++*++++**+
-                             -##########*#####*+=++**+**#*
-                              -##%%%%%%#*+++++==+*######*:
-                              :##%%%%%%%################=
-                             .=###%%%%%%%%%%%%%%%%%%%#*#=
-                             :=*#*##%%%%%%%%%%%%%%%%#***-
-                            .::=%***##%%%%%%%%%%%##*+**-.
-                             ..:##***####%%%%%##**++**:..
-                             ...=%#****#######****+*#:..
-                     ::..:-:  ...=*#************++#*-.. ..
-                     :..::::    ...=**************-:... :-:::.  ..
-                     .   ..::.   .  -==+++++++++-.      .        .
-                           .....     :=======+-  .:              .
-                               .      :=====-   ..              ..
-                                 .     :+==.   .                ..
-                                  ...   :=                      ..
-                                    .:.                         ..
-                                     ....                       .
-      .                                  .                           .        .
-      .                                                               .       ..
-      .   ..  .                                                        ..   ..:.
-     .....::...                                                         ..  .-.
-      .:.:::...                                                          .. :-.
- ..   .::::...                                                            . :-...</pre>
-                </div>
+            <a class="scroll-cue" href="#resume" aria-label="Scroll to resume"><span>SCROLL</span><i></i></a>
+        </section>
+
+        <section id="resume" class="resume section">
+            <div class="section-heading reveal">
+                <p class="kicker">/ 02 — EXPERIENCE</p>
+                <h2>Where I've<br><em>made impact.</em></h2>
             </div>
-        </div>
-    </section>
-
-    <!-- Resume -->
-    <section id="resume" class="resume section">
-        <div class="container">
-            <h2 class="section-title">Resume</h2>
-            <div class="resume-grid">
-                <div class="resume-column">
-                    <h3 class="resume-sub"><i class="fas fa-briefcase"></i> Experience</h3>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>Software Engineer</h4>
-                                <span class="timeline-company">Infosys</span>
-                                <span class="timeline-period">Present &#8226; India</span>
-                                <p>Designing and developing scalable microservices and distributed systems using Spring Boot, React, TypeScript, and cloud-native technologies.</p>
-                                <div class="chip-list">
-                                    <span class="chip">Spring Boot</span>
-                                    <span class="chip">Microservices</span>
-                                    <span class="chip">React</span>
-                                    <span class="chip">TypeScript</span>
-                                </div>
-                            </div>
-                        </div>
+            <div class="resume-layout">
+                <article class="experience-card reveal">
+                    <div class="card-index">01</div>
+                    <p class="card-type">CURRENT ROLE</p>
+                    <h3>Software Engineer</h3>
+                    <p class="company">Infosys <span>•</span> Present</p>
+                    <p>I design and develop scalable microservices and distributed systems using Spring Boot, React, TypeScript, and cloud-native technologies.</p>
+                    <div class="tag-list">
+                        <span>Spring Boot</span><span>Microservices</span><span>React</span><span>TypeScript</span>
                     </div>
+                </article>
 
-                    <h3 class="resume-sub"><i class="fas fa-graduation-cap"></i> Education</h3>
-                    <div class="timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>Bachelor of Technology (CSE)</h4>
-                                <span class="timeline-company">VIT Amaravati</span>
-                                <span class="timeline-period">CGPA: 8.88</span>
-                                <p>Major in Computer Science &amp; Engineering with focus on AI, ML, and Distributed Systems.</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>Intermediate (MPC)</h4>
-                                <span class="timeline-company">Narayana Junior College, Hyderabad</span>
-                                <span class="timeline-period">98%</span>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-content">
-                                <h4>Matriculation (SSC)</h4>
-                                <span class="timeline-company">Indus High School, Kurnool</span>
-                                <span class="timeline-period">96.7%</span>
-                            </div>
-                        </div>
-                    </div>
+                <div class="timeline reveal">
+                    <div class="timeline-heading">EDUCATION</div>
+                    <article>
+                        <span class="timeline-year">2021—2025</span>
+                        <div><h3>B.Tech — Computer Science</h3><p>VIT Amaravati <strong>CGPA 8.88</strong></p></div>
+                    </article>
+                    <article>
+                        <span class="timeline-year">2019—2021</span>
+                        <div><h3>Intermediate — MPC</h3><p>Narayana Junior College <strong>98%</strong></p></div>
+                    </article>
+                    <article>
+                        <span class="timeline-year">2019</span>
+                        <div><h3>Matriculation — SSC</h3><p>Indus High School <strong>96.7%</strong></p></div>
+                    </article>
                 </div>
 
-                <div class="resume-column">
-                    <h3 class="resume-sub"><i class="fas fa-certificate"></i> Certifications &amp; Achievements</h3>
-                    <div class="achievements-list">
-                        <div class="achievement-card">
-                            <div class="ach-badge">CCA</div>
-                            <h4>Claude Certified Architect</h4>
-                            <p>AI architecture certification specializing in Claude models and LLM systems.</p>
-                        </div>
-                        <div class="achievement-card">
-                            <div class="ach-badge">OS</div>
-                            <h4>Oracle SQL DB Architect</h4>
-                            <p>Oracle SQL Database Architect certification for enterprise database design.</p>
-                        </div>
-                        <div class="achievement-card">
-                            <div class="ach-badge">OS</div>
-                            <h4>Oracle SQL DB Architect</h4>
-                            <p>Oracle SQL Database Architect certification for enterprise database design.</p>
-                        </div>
-
-                        <div class="achievement-card">
-                            <div class="ach-badge">GCSB</div>
-                            <h4>Google Cloud Skills Boost</h4>
-                            <p>Earned all GenAI badges.</p>
-                        </div>
-                        <div class="achievement-card">
-                            <div class="ach-badge">HR</div>
-                            <h4>HackerRank 4-Star</h4>
-                            <p>Python, Java, and SQL.</p>
-                        </div>
-                        <div class="achievement-card">
-                            <div class="ach-badge">LC</div>
-                            <h4>LeetCode</h4>
-                            <p>500+ problems solved.</p>
-                        </div>
+                <div class="achievement-panel reveal">
+                    <div class="timeline-heading">CERTIFIED / ACHIEVED</div>
+                    <div class="achievement">
+                        <span>CCA</span><div><h3>Claude Certified Architect</h3><p>Claude models and LLM systems</p></div>
+                    </div>
+                    <div class="achievement">
+                        <span>SQL</span><div><h3>Oracle SQL DB Architect</h3><p>Enterprise database design</p></div>
+                    </div>
+                    <div class="achievement">
+                        <span>GCP</span><div><h3>Google Cloud Skills Boost</h3><p>All GenAI badges earned</p></div>
+                    </div>
+                    <div class="achievement">
+                        <span>4★</span><div><h3>HackerRank</h3><p>Python, Java, and SQL</p></div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills -->
-    <section id="skills" class="skills section">
-        <div class="container">
-            <h2 class="section-title">Skills</h2>
-            <p class="section-subtitle">Technologies I work with and love to build with.</p>
+        <section id="skills" class="skills section">
+            <div class="section-heading reveal">
+                <p class="kicker">/ 03 — TECHNOLOGY</p>
+                <h2>My engineering<br><em>toolbox.</em></h2>
+            </div>
             <div class="skills-grid">
-                <div class="skill-category">
-                    <div class="cat-icon"><i class="fab fa-react"></i></div>
-                    <h3>Frontend</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">React</span>
-                        <span class="skill-tag">TypeScript</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">HTML5</span>
-                        <span class="skill-tag">CSS3</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <div class="cat-icon"><i class="fas fa-code"></i></div>
-                    <h3>Backend</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Spring Boot</span>
-                        <span class="skill-tag">Java</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <div class="cat-icon"><i class="fas fa-network-wired"></i></div>
-                    <h3>Distributed Systems</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Microservices</span>
-                        <span class="skill-tag">Load Balancing</span>
-                        <span class="skill-tag">Consul Servers</span>
-                        <span class="skill-tag">Distributed Systems</span>
-                        <span class="skill-tag">Service Discovery</span><span class="skill-tag">RabbitMQ</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <div class="cat-icon"><i class="fas fa-database"></i></div>
-                    <h3>Databases</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Oracle SQL</span>
-                        <span class="skill-tag">MariaDB</span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">Redis</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <div class="cat-icon"><i class="fas fa-brain"></i></div>
-                    <h3>AI &amp; RAG</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">RAG Agents</span>
-                        <span class="skill-tag">Context Engineering</span>
-                        <span class="skill-tag">Gen AI</span>
-                        <span class="skill-tag">LLMs</span>
-                        <span class="skill-tag">Machine Learning</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <div class="cat-icon"><i class="fas fa-certificate"></i></div>
-                    <h3>Certifications</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Claude Certified Architect</span>
-                    </div>
+                <article class="skill-card reveal"><span class="skill-number">01</span><h3>Frontend</h3><div class="skill-tags"><span>React</span><span>TypeScript</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span></div></article>
+                <article class="skill-card reveal"><span class="skill-number">02</span><h3>Backend</h3><div class="skill-tags"><span>Spring Boot</span><span>Java</span><span>REST APIs</span></div></article>
+                <article class="skill-card reveal"><span class="skill-number">03</span><h3>Distributed</h3><div class="skill-tags"><span>Microservices</span><span>Kafka</span><span>RabbitMQ</span><span>Consul</span><span>Load Balancing</span></div></article>
+                <article class="skill-card reveal"><span class="skill-number">04</span><h3>Databases</h3><div class="skill-tags"><span>Oracle SQL</span><span>PostgreSQL</span><span>MariaDB</span><span>Redis</span></div></article>
+                <article class="skill-card reveal"><span class="skill-number">05</span><h3>AI &amp; RAG</h3><div class="skill-tags"><span>RAG Agents</span><span>Context Engineering</span><span>LLMs</span><span>Machine Learning</span></div></article>
+                <article class="skill-card reveal"><span class="skill-number">06</span><h3>Delivery</h3><div class="skill-tags"><span>Harness</span><span>CI/CD</span><span>Docker</span><span>Feature Flags</span></div></article>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section">
+            <div class="section-heading projects-heading reveal">
+                <p class="kicker">/ 04 — SELECTED WORK</p>
+                <h2>Systems shipped,<br><em>problems solved.</em></h2>
+            </div>
+            <div class="project-list">
+                <article class="project-card reveal">
+                    <div class="project-visual visual-purple"><span>ERP</span><div class="mini-ui"><i></i><i></i><i></i></div></div>
+                    <div class="project-copy"><p class="project-meta">01 / FULL-STACK PLATFORM</p><h3>Enterprise Recruitment<br>Platform</h3><p>An 8-service recruitment system covering candidate management, applications, interviews, analytics, and role-based access control.</p><div class="tag-list"><span>Spring Boot</span><span>React</span><span>PostgreSQL</span><span>Kafka</span></div></div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-visual visual-cyan"><span>RAG</span><div class="mini-ui chat-ui"><i></i><i></i><i></i></div></div>
+                    <div class="project-copy"><p class="project-meta">02 / AI APPLICATION</p><h3>RAG-Based<br>Hospital Chatbot</h3><p>An intelligent hospital assistant for symptom queries, appointment booking, medical records, department guidance, and document retrieval.</p><div class="tag-list"><span>Spring AI</span><span>RAG</span><span>LLM</span><span>Vector DB</span></div></div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-visual visual-orange"><span>SHOP</span><div class="mini-ui shop-ui"><i></i><i></i><i></i></div></div>
+                    <div class="project-copy"><p class="project-meta">03 / COMMERCE + AI</p><h3>Single-Owner<br>Commerce Platform</h3><p>A 4-microservice commerce platform with API gateway, order tracking, payment integration, Redis caching, and MCP-powered AI support.</p><div class="tag-list"><span>Microservices</span><span>API Gateway</span><span>Redis</span><span>MCP</span></div></div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-visual visual-green"><span>CD</span><div class="mini-ui pipeline-ui"><i></i><i></i><i></i></div></div>
+                    <div class="project-copy"><p class="project-meta">04 / DELIVERY AUTOMATION</p><h3>Harness-Powered<br>Full-Stack System</h3><p>A complete BRD-to-production workflow using React and Spring Boot microservices, with agents, hooks, skills, CI/CD, and progressive delivery.</p><div class="tag-list"><span>Harness</span><span>CI/CD</span><span>Feature Flags</span><span>Docker</span></div></div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="contact-inner reveal">
+                <p class="kicker">/ 05 — START A CONVERSATION</p>
+                <h2>Have a problem<br><em>worth solving?</em></h2>
+                <a class="contact-email" href="mailto:bhanukirankumarreddy777@gmail.com">
+                    bhanukirankumarreddy777@gmail.com <span>↗</span>
+                </a>
+                <div class="social-row">
+                    <a href="https://www.linkedin.com/in/bhanu-kiran-kumar-reddy-498b9b276/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="https://github.com/bhanukiran414" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://leetcode.com/u/Bhanukiran7" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+                    <a href="https://wa.me/916305896861" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="projects section">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-            <p class="section-subtitle">Full-stack systems, AI agents, and distributed architectures I have built.</p>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-thumbnail"><i class="fas fa-briefcase"></i></div>
-                    <div class="project-content">
-                        <span class="project-category">Full-Stack Recruitment Platform</span>
-                        <h3 class="project-title">Enterprise Recruitment Platform</h3>
-                        <p class="project-excerpt">Full-stack recruitment platform with 8 microservices architecture. Candidate management, job posting, application tracking, interview scheduling, and analytics dashboard with role-based access control.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Spring Boot</span><span class="tech-tag">React</span><span class="tech-tag">TypeScript</span><span class="tech-tag">Microservices</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Docker</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">Kafka</span>
-                        </div>
-
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-thumbnail"><i class="fas fa-hospital"></i></div>
-                    <div class="project-content">
-                        <span class="project-category">AI &amp; RAG Chatbot</span>
-                        <h3 class="project-title">RAG-Based Hospital Chatbot</h3>
-                        <p class="project-excerpt">Intelligent hospital assistant using Spring AI and Retrieval-Augmented Generation. Symptom queries, appointment booking, medical records access, and department guidance with vector database for document retrieval.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Spring AI</span><span class="tech-tag">Spring Boot</span><span class="tech-tag">RAG</span><span class="tech-tag">LLM</span><span class="tech-tag">Vector DB</span><span class="tech-tag">Java</span><span class="tech-tag">PostgreSQL</span>
-                        </div>
-
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-thumbnail"><i class="fas fa-shopping-cart"></i></div>
-                    <div class="project-content">
-                        <span class="project-category">Ecommerce &amp; AI Chatbot</span>
-                        <h3 class="project-title">Single-Owner Ecommerce Platform</h3>
-                        <p class="project-excerpt">Single-owner ecommerce site with 4 microservices + API Gateway. Product catalog, order management, payment integration, AI chatbot for order tracking, policy queries, and MCP (Model Context Protocol) tools.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Spring Boot</span><span class="tech-tag">API Gateway</span><span class="tech-tag">Microservices</span><span class="tech-tag">AI Chatbot</span><span class="tech-tag">MCP Tools</span><span class="tech-tag">React</span><span class="tech-tag">Redis</span><span class="tech-tag">MongoDB</span>
-                        </div>
-
-                    </div>
-                </div>
-                <!-- Harness Project Card -->
-                <div class="project-card">
-                    <div class="project-thumbnail">
-                        <i class="fas fa-bolt"></i>
-                    </div>
-                    <div class="project-content">
-                        <span class="project-category">Harness CD / Feature Management</span>
-                        <h3 class="project-title">Harness-Powered Full-Stack Project</h3>
-                        <p class="project-excerpt">Built a full-stack project using React and Spring Boot backend in microservices architecture from BRD to end product, leveraging Harness with agents, hooks, skills, and commands for end-to-end CI/CD, feature flagging, and progressive delivery.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Harness</span><span class="tech-tag">React</span><span class="tech-tag">Spring Boot</span><span class="tech-tag">Microservices</span><span class="tech-tag">Agents</span><span class="tech-tag">Hooks</span><span class="tech-tag">Skills</span><span class="tech-tag">Commands</span><span class="tech-tag">CI/CD</span><span class="tech-tag">Feature Flags</span>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="contact section">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-wrapper">
-                <div class="contact-info">
-                    <p><i class="fas fa-envelope"></i> bhanukirankumarreddy777@gmail.com</p>
-                    <p><i class="fab fa-linkedin"></i> linkedin.com/in/bhanu-kiran-kumar-reddy-498b9b276</p>
-                    <p><i class="fab fa-github"></i> github.com/bhanukiran414</p>
-                    <p><i class="fas fa-leetcode"></i> leetcode.com/u/Bhanukiran7</p>
-                    <p><i class="fab fa-whatsapp"></i> +91 6305896861</p>
-                </div>
-                <div class="contact-actions">
-                    <a href="mailto:bhanukirankumarreddy777@gmail.com" class="btn btn-primary">Mail Me</a>
-                    <a href="https://wa.me/916305896861" class="btn btn-outline" target="_blank">WhatsApp Me</a>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2026 Bhanu Kiran Kumar Reddy. Built with &#10084;&#65039; and deployed on Cloudflare Pages.</p>
-        </div>
+        <p>© <span id="year">2026</span> Bhanu Kiran Kumar Reddy</p>
+        <p>Designed to be remembered.</p>
     </footer>
-
     <script src="script.js"></script>
 </body>
 </html>
